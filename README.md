@@ -381,3 +381,10 @@ For support, email support@crewvar.com or create an issue in the repository.
 Built with ❤️ for the cruise ship community
 #   c r e w c r e x  
  
+
+## Setup: keys and config
+
+Keys and config files are not stored in this repository.
+
+- Copy `.env.example` to `.env` and fill in your Firebase values (`VITE_FIREBASE_API_KEY`, …).
+- Add your own `android/app/google-services.json` from the Firebase console.

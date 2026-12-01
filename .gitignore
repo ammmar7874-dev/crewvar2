@@ -113,3 +113,12 @@ cypress/screenshots/
 
 # TypeScript
 *.tsbuildinfo
+
+# secrets — never commit
+.env.*
+!.env.example
+*.jks
+*.keystore
+key.properties
+google-services.json
+GoogleService-Info.plist
